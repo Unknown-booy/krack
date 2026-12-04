@@ -1,5 +1,5 @@
 # krack
-========================================================================
+
  zipcrack.py -- a small self-contained ZIP password tester
 ========================================================================
 
@@ -388,5 +388,5 @@
  Running it against an archive you do not control may be illegal in
  your jurisdiction. The author accepts no liability for misuse.
 
-========================================================================
+====================================
 </plain>
